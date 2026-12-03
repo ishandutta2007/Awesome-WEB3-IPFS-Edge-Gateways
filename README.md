@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-WEB3-IPFS-Edge-Gateways/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-WEB3-IPFS-Edge-Gateways?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-WEB3-IPFS-Edge-Gateways/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-WEB3-IPFS-Edge-Gateways?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-WEB3-IPFS-Edge-Gateways/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-WEB3-IPFS-Edge-Gateways?style=flat-square" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutaa2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -140,25 +140,25 @@ You can also support the maintainer directly via [GitHub Sponsors (Buy a Coffee 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Kubo (go-ipfs)](https://github.com/ipfs/kubo)** <a href="https://github.com/ipfs/kubo/stargazers"><img src="https://img.shields.io/github/stars/ipfs/kubo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kubo (go-ipfs)](https://github.com/ipfs/kubo)** <a href="https://github.com/ipfs/kubo/stargazers"><img src="https://img.shields.io/github/stars/ipfs/kubo?style=social&color=white" alt="GitHub_Stars"/></a>  
   The canonical reference implementation of IPFS in Go, maintained by the IPFS project. Includes a built-in HTTP gateway that can serve IPFS content locally or be exposed as a public gateway.
 
-- **[Reth (Rust Ethereum)](https://github.com/paradigmxyz/reth)** <a href="https://github.com/paradigmxyz/reth/stargazers"><img src="https://img.shields.io/github/stars/paradigmxyz/reth?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Reth (Rust Ethereum)](https://github.com/paradigmxyz/reth)** <a href="https://github.com/paradigmxyz/reth/stargazers"><img src="https://img.shields.io/github/stars/paradigmxyz/reth?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modular, contributor-friendly Ethereum execution client in Rust built by Paradigm, providing high-performance JSON-RPC endpoints for self-hosted Web3 edge infrastructure.
 
-- **[Bee (Ethereum Swarm)](https://github.com/ethersphere/bee)** <a href="https://github.com/ethersphere/bee/stargazers"><img src="https://img.shields.io/github/stars/ethersphere/bee?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Bee (Ethereum Swarm)](https://github.com/ethersphere/bee)** <a href="https://github.com/ethersphere/bee/stargazers"><img src="https://img.shields.io/github/stars/ethersphere/bee?style=social&color=white" alt="GitHub_Stars"/></a>  
   Go implementation of the Ethereum Swarm decentralized storage and content distribution node, featuring an integrated HTTP gateway/API for serving decentralized content.
 
-- **[Helia (js-ipfs successor)](https://github.com/ipfs/helia)** <a href="https://github.com/ipfs/helia/stargazers"><img src="https://img.shields.io/github/stars/ipfs/helia?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Helia (js-ipfs successor)](https://github.com/ipfs/helia)** <a href="https://github.com/ipfs/helia/stargazers"><img src="https://img.shields.io/github/stars/ipfs/helia?style=social&color=white" alt="GitHub_Stars"/></a>  
   The modern JavaScript/TypeScript implementation of IPFS, providing a gateway-capable node for browser and Node.js environments without centralized gateway dependency.
 
-- **[eRPC](https://github.com/erpc/erpc)** <a href="https://github.com/erpc/erpc/stargazers"><img src="https://img.shields.io/github/stars/erpc/erpc?style=social&color=white" alt="GitHub stars"/></a>  
+- **[eRPC](https://github.com/erpc/erpc)** <a href="https://github.com/erpc/erpc/stargazers"><img src="https://img.shields.io/github/stars/erpc/erpc?style=social&color=white" alt="GitHub_Stars"/></a>  
   Fault-tolerant, caching EVM RPC proxy and load-balancer designed to sit in front of multiple commercial or self-hosted RPC providers for failover and edge caching.
 
-- **[Rainbow](https://github.com/ipfs/rainbow)** <a href="https://github.com/ipfs/rainbow/stargazers"><img src="https://img.shields.io/github/stars/ipfs/rainbow?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Rainbow](https://github.com/ipfs/rainbow)** <a href="https://github.com/ipfs/rainbow/stargazers"><img src="https://img.shields.io/github/stars/ipfs/rainbow?style=social&color=white" alt="GitHub_Stars"/></a>  
   Standalone, high-performance IPFS HTTP gateway daemon extracted from Kubo, optimized for serving public or dedicated IPFS gateway traffic.
 
-- **[Someguy](https://github.com/ipfs/someguy)** <a href="https://github.com/ipfs/someguy/stargazers"><img src="https://img.shields.io/github/stars/ipfs/someguy?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Someguy](https://github.com/ipfs/someguy)** <a href="https://github.com/ipfs/someguy/stargazers"><img src="https://img.shields.io/github/stars/ipfs/someguy?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight delegated routing server for IPFS that accelerates peer and content discovery for edge gateways and browser nodes.
 
 
